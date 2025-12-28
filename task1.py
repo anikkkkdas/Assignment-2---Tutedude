@@ -5,7 +5,7 @@ Problem Statement:  Write a Python program that:
 3. 	Displays the result accordingly.
 '''
 
-num = int(input("Enter an integer: "))
+num = int(input("Enter a number: "))
 if num % 2 == 0:
     print(f"{num} is an even number.")
 else:
